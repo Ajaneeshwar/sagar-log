@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Set up Sagar Log locally:
+#   1. Verify Node.js >= 22 is available.
+#   2. Copy .env.example to .env if .env does not already exist.
+#   3. Install root server packages and web/ packages.
+#   4. Build the web app into web/dist.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ROOT"
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "Error: Node.js 22 or later is required." >&2
+  exit 1
+fi
+
+NODE_MAJOR="$(node -p 'process.versions.node.split(".")[0]')"
+if [ "$NODE_MAJOR" -lt 22 ]; then
+  echo "Error: Node.js 22 or later is required (found $(node -v))." >&2
+  exit 1
+fi
+
+if [ ! -f .env ]; then
+  cp .env.example .env
+  echo "Created .env from .env.example (SARVAM_API_KEY left empty)."
+else
+  echo "Keeping existing .env file."
+fi
+
+if [ -f package-lock.json ]; then
+  npm ci --no-audit --no-fund
+else
+  npm install --no-audit --no-fund --package-lock=false
+fi
+
+if [ -f web/package-lock.json ]; then
+  npm ci --prefix web --no-audit --no-fund
+else
+  npm install --prefix web --no-audit --no-fund
+fi
+
+npm --prefix web run build
+
+cat <<'EOF'
+
+Sagar Log local setup is complete.
+
+Next steps:
+  - Set SARVAM_API_KEY in .env (or your shell environment) to enable live voice, translation, and vision calls.
+  - Optionally set ADMIN_PIN in .env to protect inspector writes.
+  - Start the app:        npm start
+  - Run server tests:     npm test
+  - Typecheck the web UI: npm --prefix web run typecheck
+  - Rebuild the web UI:   npm --prefix web run build
+EOF

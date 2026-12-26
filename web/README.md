@@ -1,7 +1,8 @@
 # web/: the Sagar Log frontend
 
-Vite, React 19, TypeScript, Tailwind CSS v4, Motion, React Router. `scripts/gon deploy` installs and
-builds on gon; `vite build` has no type-check, so never run npm on the laptop.
+Vite, React 19, TypeScript, Tailwind CSS v4, Motion, React Router. Run `scripts/setup` from the repo root
+to install packages and build to `web/dist`, or use `npm --prefix web run typecheck`, `npm --prefix web run build`,
+and `npm --prefix web run dev` directly. (`vite build` does not run TypeScript checking.)
 
 ## Tokens (`src/styles/tokens.css`): utilities like `bg-teak`, or `var(--color-…)`
 

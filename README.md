@@ -168,13 +168,15 @@ flowchart LR
 
 ## Run it
 
-You need Node.js 22 or later and a Sarvam API key.
+You need Node.js 22 or later (and a Sarvam API key for live voice, translation, and vision calls).
 
 ```bash
-cp .env.example .env        # then set SARVAM_API_KEY and ADMIN_PIN
-(cd web && npm install && npm run build)
+scripts/setup               # copies .env.example to .env if missing, installs packages, builds web/
+# Optional: edit .env to set SARVAM_API_KEY (and ADMIN_PIN for inspector writes).
 npm start                   # runs node server.mjs
 ```
+
+You can also run `npm run setup`. The script never overwrites an existing `.env` and never commits it (`.env` is gitignored). Without `SARVAM_API_KEY`, the web screens, sample data, and non-AI routes still run, while live voice logging, translation, speech, and receipt/report vision calls fail until a key is provided.
 
 The server prints `Sagar Log is running at http://127.0.0.1:3000`. It serves the built frontend from `web/dist`.
 
@@ -207,6 +209,13 @@ Tests in `test/` cover proof rules and log integrity, server routes, receiver co
 
 ```bash
 npm test
+```
+
+Typecheck and rebuild the frontend in `web/`:
+
+```bash
+npm --prefix web run typecheck
+npm --prefix web run build
 ```
 
 To reset the demo data, stop the server and run `npm run reseed` (or `scripts/reseed`). It backs up the database inside `DATA_DIR` and removes it, and the next start loads fresh sample data.
