@@ -1,0 +1,13 @@
+{
+  "name": "kayal-log",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Multilingual voice logbook that lets Indian coastal fishing boat crews prove where their waste went",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "reseed": "node scripts/reseed"
+  }
+}

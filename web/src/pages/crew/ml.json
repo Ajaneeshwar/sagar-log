@@ -1,0 +1,502 @@
+{
+  "pastEntries": {
+    "en": "My past entries",
+    "ml": "എൻ്റെ പഴയ എൻട്രികൾ"
+  },
+  "pastLoading": {
+    "en": "Loading your entries…",
+    "ml": "നിങ്ങളുടെ എൻട്രികൾ ലോഡ് ചെയ്യുന്നു..."
+  },
+  "pastEmpty": {
+    "en": "No entries for this boat yet.",
+    "ml": "ഈ ബോട്ടിന് ഇതുവരെ എൻട്രികളൊന്നും ലഭ്യമല്ല."
+  },
+  "pastError": {
+    "en": "Could not load your entries. Check your connection and try again.",
+    "ml": "നിങ്ങളുടെ എൻട്രികൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല. നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+  },
+  "pastRetry": {
+    "en": "Try again",
+    "ml": "വീണ്ടും ശ്രമിക്കുക"
+  },
+  "pastClose": {
+    "en": "Close past entries",
+    "ml": "പഴയ എൻട്രികൾ അടയ്ക്കുക"
+  },
+  "pastNoPlace": {
+    "en": "No place named",
+    "ml": "സ്ഥലമൊന്നുമില്ല"
+  },
+  "qrOpen": {
+    "en": "QR codes",
+    "ml": "QR കോഡുകൾ"
+  },
+  "qrTitle": {
+    "en": "QR codes for this boat",
+    "ml": "ഈ ബോട്ടിനായുള്ള QR കോഡുകൾ"
+  },
+  "qrClose": {
+    "en": "Close QR codes",
+    "ml": "QR കോഡുകൾ അടയ്ക്കുക"
+  },
+  "qrCrew": {
+    "en": "Crew link",
+    "ml": "ജീവനക്കാരുടെ ലിങ്ക്"
+  },
+  "qrCrewNote": {
+    "en": "For the crew. Keep it inside the cabin.",
+    "ml": "ജീവനക്കാർക്ക്. ഇത് കാബിനുള്ളിൽ സൂക്ഷിക്കുക."
+  },
+  "qrGuest": {
+    "en": "Public record",
+    "ml": "പൊതു രേഖ"
+  },
+  "qrGuestNote": {
+    "en": "For guests. Put it where they board.",
+    "ml": "അതിഥികൾക്ക്. അവർ ബോർഡിംഗ് ചെയ്യുന്നിടത്ത് വെക്കുക."
+  },
+  "back": {
+    "en": "Back to start",
+    "ml": "തുടക്കത്തിലേക്ക് മടങ്ങുക"
+  },
+  "locAccurate": {
+    "en": "Accurate",
+    "ml": "കൃത്യം"
+  },
+  "stateReady": {
+    "en": "Tap to speak",
+    "ml": "സംസാരിക്കാൻ ടാപ്പ് ചെയ്യുക"
+  },
+  "stateListening": {
+    "en": "Tap to send",
+    "ml": "അയയ്ക്കാൻ ടാപ്പ് ചെയ്യുക"
+  },
+  "stateSending": {
+    "en": "Sending",
+    "ml": "അയയ്ക്കുന്നു"
+  },
+  "stateAnswered": {
+    "en": "Answered. Tap to log another.",
+    "ml": "മറുപടി നൽകി. മറ്റൊന്ന് രേഖപ്പെടുത്താൻ ടാപ്പ് ചെയ്യുക."
+  },
+  "recordStart": {
+    "en": "Start recording",
+    "ml": "റെക്കോർഡിംഗ് ആരംഭിക്കുക"
+  },
+  "recordStop": {
+    "en": "Send recording",
+    "ml": "റെക്കോർഡിംഗ് അയയ്ക്കുക"
+  },
+  "recordCancel": {
+    "en": "Cancel recording",
+    "ml": "റെക്കോർഡിംഗ് റദ്ദാക്കുക"
+  },
+  "introTitle": {
+    "en": "Say what you emptied, how much, and where or who took it",
+    "ml": "നിങ്ങൾ എന്താണ് ഒഴിഞ്ഞത്, എത്ര, എവിടെ അല്ലെങ്കിൽ ആരാണ് എടുത്തതെന്ന് പറയുക"
+  },
+  "introAnyLanguage": {
+    "en": "Speak in Malayalam, Tamil, Hindi, Bengali or your own language.",
+    "ml": "മലയാളം, തമിഴ്, ഹിന്ദി, ബംഗാളി അല്ലെങ്കിൽ നിങ്ങളുടെ സ്വന്തം ഭാഷയിൽ സംസാരിക്കുക."
+  },
+  "introExample": {
+    "en": "We emptied 800 litres from the holding tank at Harbour North STP.",
+    "ml": "ഞങ്ങൾ ഹാർബർ നോർത്ത് എസ്.ടി.പിയിലെ ഹോൾഡിംഗ് ടാങ്കിൽ നിന്ന് 800 ലിറ്റർ മലിനജലം ഒഴുക്കിക്കളഞ്ഞു."
+  },
+  "introExampleTruck": {
+    "en": "A septic truck, TN-07-AB-1234, took 300 litres.",
+    "ml": "ഒരു സെപ്റ്റിക് ട്രക്ക്, TN-07-AB-1234, 300 ലിറ്റർ കൊണ്ടുപോയി."
+  },
+  "forExample": {
+    "en": "For example",
+    "ml": "ഉദാഹരണത്തിന്"
+  },
+  "lastSewage": {
+    "en": "Tank last emptied",
+    "ml": "ടാങ്ക് അവസാനമായി ഒഴിഞ്ഞത്"
+  },
+  "notYet": {
+    "en": "Not logged yet",
+    "ml": "ഇതുവരെ രേഖപ്പെടുത്തിയിട്ടില്ല"
+  },
+  "you": {
+    "en": "You",
+    "ml": "നിങ്ങൾ"
+  },
+  "replyFrom": {
+    "en": "Sagar Log",
+    "ml": "സാഗർ ലോഗ്"
+  },
+  "playAgain": {
+    "en": "Play again",
+    "ml": "വീണ്ടും പ്ലേ ചെയ്യുക"
+  },
+  "speaking": {
+    "en": "Speaking",
+    "ml": "സംസാരിക്കുന്നു"
+  },
+  "type": {
+    "en": "Type",
+    "ml": "ടൈപ്പ് ചെയ്യുക"
+  },
+  "speak": {
+    "en": "Speak",
+    "ml": "മൈക്രോഫോണിൽ സംസാരിക്കുക"
+  },
+  "typeLabel": {
+    "en": "Type what you emptied and where",
+    "ml": "നിങ്ങൾ ഏത് തരത്തിലുള്ള മാലിന്യമാണ് ഒഴുക്കിക്കളഞ്ഞതെന്നും എവിടെയാണ് ഒഴുക്കിക്കളഞ്ഞതെന്നും ടൈപ്പ് ചെയ്യുക"
+  },
+  "send": {
+    "en": "Send",
+    "ml": "അയയ്ക്കുക"
+  },
+  "photoFailTitle": {
+    "en": "That photo could not be read",
+    "ml": "ആ ഫോട്ടോ വായിക്കാൻ കഴിഞ്ഞില്ല."
+  },
+  "photoFailBody": {
+    "en": "Take the photo again.",
+    "ml": "ഫോട്ടോ വീണ്ടും എടുക്കുക."
+  },
+  "addPhoto": {
+    "en": "Add photo",
+    "ml": "ഫോട്ടോ ചേർക്കുക"
+  },
+  "photoReading": {
+    "en": "Reading the photo",
+    "ml": "ഫോട്ടോ വായിക്കുന്നു"
+  },
+  "photoAddFailed": {
+    "en": "Could not add the photo",
+    "ml": "ഫോട്ടോ ചേർക്കാൻ കഴിഞ്ഞില്ല"
+  },
+  "savedTitle": {
+    "en": "Saved to the boat’s record",
+    "ml": "ബോട്ടിന്റെ രേഖയിൽ സേവ് ചെയ്തു"
+  },
+  "waste": {
+    "en": "Waste",
+    "ml": "മാലിന്യ വസ്തു"
+  },
+  "quantity": {
+    "en": "Quantity",
+    "ml": "മാലിന്യത്തിന്റെ അളവ്"
+  },
+  "place": {
+    "en": "Place",
+    "ml": "സ്ഥലം"
+  },
+  "proof": {
+    "en": "Proof",
+    "ml": "തെളിവ്"
+  },
+  "notSaid": {
+    "en": "Not said",
+    "ml": "പറഞ്ഞില്ല"
+  },
+  "fix": {
+    "en": "Fix",
+    "ml": "ശരിയാക്കുക"
+  },
+  "fixTitle": {
+    "en": "Pick the right quantity",
+    "ml": "ശരിയായ അളവ് തിരഞ്ഞെടുക്കുക"
+  },
+  "fixOther": {
+    "en": "Or type the quantity",
+    "ml": "അല്ലെങ്കിൽ അളവ് ടൈപ്പ് ചെയ്യുക"
+  },
+  "fixSave": {
+    "en": "Save quantity",
+    "ml": "അളവ് സംരക്ഷിക്കുക"
+  },
+  "cancel": {
+    "en": "Cancel",
+    "ml": "റദ്ദാക്കുക"
+  },
+  "corrected": {
+    "en": "Corrected",
+    "ml": "തിരുത്തി"
+  },
+  "kindSewage": {
+    "en": "Toilet tank emptied",
+    "ml": "ടോയ്‌ലറ്റ് ടാങ്ക് ഒഴിഞ്ഞു"
+  },
+  "kindSolid": {
+    "en": "Nets, gear and dry waste handed over",
+    "ml": "വലകളും മത്സ്യബന്ധന ഉപകരണങ്ങളും ഉണങ്ങിയ മാലിന്യവും കൈമാറി"
+  },
+  "kindOil": {
+    "en": "Engine oil handed over",
+    "ml": "എഞ്ചിൻ ഓയിൽ കൈമാറി"
+  },
+  "levelDeclared": {
+    "en": "Declared",
+    "ml": "ക്രൂവിന്റെ പ്രഖ്യാപനം"
+  },
+  "levelLocation": {
+    "en": "Location",
+    "ml": "ലൊക്കേഷനിൽ നിന്നുള്ള തെളിവ്"
+  },
+  "levelReceipt": {
+    "en": "Receipt",
+    "ml": "രസീത്"
+  },
+  "levelConfirmed": {
+    "en": "Confirmed",
+    "ml": "സ്ഥിരീകരിച്ചു"
+  },
+  "levelDisputed": {
+    "en": "Disputed",
+    "ml": "തർക്കവിഷയം"
+  },
+  "reasonConfirmed": {
+    "en": "The receiver confirmed they took this waste.",
+    "ml": "സ്വീകർത്താവ് ഈ മാലിന്യം എടുത്തതായി സ്ഥിരീകരിച്ചു."
+  },
+  "reasonDisputed": {
+    "en": "The receiver said they did not receive this waste.",
+    "ml": "സ്വീകർത്താവ് ഈ മാലിന്യം ലഭിച്ചില്ലെന്ന് പറഞ്ഞു."
+  },
+  "reasonLocation": {
+    "en": "The phone was at an open collection point that takes this waste.",
+    "ml": "ഫോൺ ഒരു മാലിന്യ ശേഖരണ കേന്ദ്രത്തിലായിരുന്നു. കേന്ദ്രം തുറന്നിട്ടുണ്ട്, ഈ മാലിന്യം സ്വീകരിക്കുന്നു."
+  },
+  "reasonReceipt": {
+    "en": "The phone was at the collection point, and the photo was read as a receipt.",
+    "ml": "ഫോൺ മാലിന്യ ശേഖരണ കേന്ദ്രത്തിലായിരുന്നു, ഫോട്ടോ ഒരു രസീതായി വായിച്ചു."
+  },
+  "reasonNoLocation": {
+    "en": "The phone’s location was not known, so only your word backs this entry.",
+    "ml": "ഫോൺ ലൊക്കേഷൻ അജ്ഞാതമായിരുന്നു, അതിനാൽ ഈ എൻട്രിക്കുള്ള ഏക തെളിവ് ക്രൂവിന്റെ പ്രഖ്യാപനമാണ്."
+  },
+  "reasonNoFacility": {
+    "en": "No collection point takes this kind of waste.",
+    "ml": "ഈ തരത്തിലുള്ള മാലിന്യം സ്വീകരിക്കുന്ന മാലിന്യ ശേഖരണ കേന്ദ്രം ലഭ്യമല്ല."
+  },
+  "reasonTooFar": {
+    "en": "The phone was too far from the collection point.",
+    "ml": "ഫോൺ മാലിന്യ ശേഖരണ കേന്ദ്രത്തിൽ നിന്ന് വളരെ അകലെയായിരുന്നു."
+  },
+  "reasonClosed": {
+    "en": "This collection point is marked closed.",
+    "ml": "ഈ മാലിന്യ ശേഖരണ കേന്ദ്രം അടച്ചിരിക്കുന്നു എന്ന് രേഖപ്പെടുത്തിയിരിക്കുന്നു."
+  },
+  "photoIsReceipt": {
+    "en": "Receipt photo read",
+    "ml": "രസീത് ഫോട്ടോ വായിച്ചു."
+  },
+  "photoNotReceipt": {
+    "en": "Photo kept, but it did not look like a receipt.",
+    "ml": "ഫോട്ടോ സൂക്ഷിച്ചു, പക്ഷേ അത് രസീത് പോലെ തോന്നിയില്ല."
+  },
+  "handover": {
+    "en": "Handed to",
+    "ml": "കൈമാറിയത്"
+  },
+  "methodPoint": {
+    "en": "Collection point",
+    "ml": "ശേഖരണ കേന്ദ്രം"
+  },
+  "methodTruck": {
+    "en": "Suction truck",
+    "ml": "സക്ഷൻ ട്രക്ക്"
+  },
+  "methodPump": {
+    "en": "Mobile pump",
+    "ml": "മൊബൈൽ പമ്പ്"
+  },
+  "methodCollector": {
+    "en": "Waste collector",
+    "ml": "മാലിന്യം ശേഖരിക്കുന്ന ഉപകരണം"
+  },
+  "methodBin": {
+    "en": "Waste bin",
+    "ml": "മാലിന്യ പാത്രം"
+  },
+  "vehicle": {
+    "en": "Vehicle",
+    "ml": "വാഹനം"
+  },
+  "receivedBy": {
+    "en": "Received by",
+    "ml": "സ്വീകരിച്ചത്"
+  },
+  "reasonNoFixedPoint": {
+    "en": "There is no fixed collection point to check, so only your word backs this entry.",
+    "ml": "പരിശോധിക്കാൻ ഒരു നിശ്ചിത ശേഖരണ കേന്ദ്രം ഇല്ലാത്തതിനാൽ, നിങ്ങളുടെ വാക്ക് മാത്രമേ ഈ എൻട്രിയെ പിന്തുണയ്ക്കുകയുള്ളൂ."
+  },
+  "reasonHandoverSlip": {
+    "en": "The photo shows the operator’s slip or the vehicle’s number plate.",
+    "ml": "ഫോട്ടോയിൽ ഓപ്പറേറ്ററുടെ സ്ലിപ്പോ വാഹനത്തിന്റെ നമ്പർ പ്ലേറ്റോ കാണിക്കുന്നു."
+  },
+  "reasonWasteBin": {
+    "en": "Nobody receives waste at a public bin, so this entry stays Declared.",
+    "ml": "പൊതു ചവറ്റുകുട്ടയിൽ ആരും മാലിന്യം സ്വീകരിക്കുന്നില്ല, അതിനാൽ ഈ എൻട്രി ഡിക്ലയേർഡ് ആയി തുടരുന്നു."
+  },
+  "slipTip": {
+    "en": "Add a photo of the operator’s slip or the number plate to raise this entry to Receipt.",
+    "ml": "ഈ എൻട്രിയെ രസീത് ആക്കാൻ ഓപ്പറേറ്ററുടെ സ്ലിപ്പിന്റെയോ നമ്പർ പ്ലേറ്റിന്റെയോ ഫോട്ടോ ചേർക്കുക."
+  },
+  "photoIsSlip": {
+    "en": "Slip or number plate read",
+    "ml": "സ്ലിപ്പോ നമ്പർ പ്ലേറ്റോ വായിക്കുക"
+  },
+  "handoverTitle": {
+    "en": "Show this to the receiver",
+    "ml": "ഇത് സ്വീകർത്താവിന് കാണിക്കുക"
+  },
+  "handoverCode": {
+    "en": "Handover code",
+    "ml": "കൈമാറ്റ കോഡ്"
+  },
+  "handoverBody": {
+    "en": "When the treatment plant, truck or collector confirms it, this entry becomes Confirmed, the strongest proof.",
+    "ml": "ട്രീറ്റ്മെന്റ് പ്ലാന്റോ, ട്രക്കോ, കളക്ടറോ ഇത് സ്ഥിരീകരിക്കുമ്പോൾ, ഈ എൻട്രി സ്ഥിരീകരിക്കപ്പെട്ടതായി മാറുന്നു, ഇത് ഏറ്റവും ശക്തമായ തെളിവാണ്."
+  },
+  "handoverQr": {
+    "en": "QR code for the receiver to scan",
+    "ml": "സ്കാൻ ചെയ്യാൻ സ്വീകർത്താവിനുള്ള QR കോഡ്"
+  },
+  "photoNotSlip": {
+    "en": "Photo kept, but it did not show a slip or a number plate.",
+    "ml": "ഫോട്ടോ സൂക്ഷിച്ചിട്ടുണ്ട്, പക്ഷേ അതിൽ സ്ലിപ്പോ നമ്പർ പ്ലേറ്റോ കാണിച്ചിട്ടില്ല."
+  },
+  "locFinding": {
+    "en": "Finding location",
+    "ml": "ഫോണിന്റെ ലൊക്കേഷൻ തിരയുന്നു..."
+  },
+  "locReady": {
+    "en": "Location known",
+    "ml": "ഫോൺ ലൊക്കേഷൻ കണ്ടെത്തി"
+  },
+  "locOff": {
+    "en": "Location off",
+    "ml": "ഫോൺ ലൊക്കേഷൻ ഓഫാണ്"
+  },
+  "locIdle": {
+    "en": "Share location",
+    "ml": "ലൊക്കേഷൻ പങ്കിടുക"
+  },
+  "locWhy": {
+    "en": "It shows you were at the collection point, so the entry gets Location proof.",
+    "ml": "നിങ്ങൾ ശേഖരണ സ്ഥലത്ത് ഉണ്ടായിരുന്നത് ഇത് കാണിക്കുന്നു, അതിനാൽ എൻട്രിയ്ക്ക് ലൊക്കേഷൻ തെളിവ് ലഭിക്കുന്നു."
+  },
+  "stageLocating": {
+    "en": "Finding your location",
+    "ml": "നിങ്ങളുടെ ലൊക്കേഷൻ കണ്ടെത്തുന്നു"
+  },
+  "stageUploading": {
+    "en": "Uploading",
+    "ml": "അപ്‌ലോഡ് ചെയ്യുന്നു"
+  },
+  "stageListening": {
+    "en": "Listening to your recording",
+    "ml": "നിങ്ങളുടെ റെക്കോർഡിംഗ് കേൾക്കുന്നു"
+  },
+  "stageChecking": {
+    "en": "Checking where it went",
+    "ml": "അത് എവിടെ പോയെന്ന് പരിശോധിക്കുന്നു"
+  },
+  "stageReplying": {
+    "en": "Writing the reply",
+    "ml": "മറുപടി എഴുതുന്നു"
+  },
+  "stageSlow": {
+    "en": "On a slow connection this can take up to a minute.",
+    "ml": "ഒരു മന്ദഗതിയിലുള്ള കണക്ഷനിൽ ഇതിന് ഒരു മിനിറ്റ് വരെ എടുത്തേക്കാം."
+  },
+  "nearestOpen": {
+    "en": "Nearest open point",
+    "ml": "അടുത്തുള്ള തുറന്ന മാലിന്യ ശേഖരണ കേന്ദ്രം"
+  },
+  "micDeniedTitle": {
+    "en": "The microphone is blocked",
+    "ml": "മൈക്രോഫോൺ തടസ്സപ്പെട്ടിരിക്കുന്നു."
+  },
+  "micDeniedBody": {
+    "en": "Allow the microphone for this site in your browser settings, or type instead.",
+    "ml": "നിങ്ങളുടെ ബ്രൗസർ ക്രമീകരണങ്ങളിൽ ഈ സൈറ്റിനായി മൈക്രോഫോൺ അനുവദിക്കുക, അല്ലെങ്കിൽ പകരം ടൈപ്പ് ചെയ്യുക."
+  },
+  "micMissingTitle": {
+    "en": "This browser cannot record here",
+    "ml": "ഈ ബ്രൗസറിന് ഇവിടെ റെക്കോർഡ് ചെയ്യാൻ കഴിയില്ല."
+  },
+  "micMissingBody": {
+    "en": "Type what you emptied and where instead.",
+    "ml": "പകരം, നിങ്ങൾ ഒഴിഞ്ഞ മാലിന്യത്തിന്റെ തരം, എവിടെ നിന്ന് ഒഴിഞ്ഞു എന്ന് ടൈപ്പ് ചെയ്യുക."
+  },
+  "locDeniedTitle": {
+    "en": "Location is off",
+    "ml": "ഫോൺ ലൊക്കേഷൻ ഓഫാണ്"
+  },
+  "locDeniedBody": {
+    "en": "Entries will be saved as Declared. Turn on location for this site to prove where you were.",
+    "ml": "എൻട്രികൾ ക്രൂവിന്റെ പ്രഖ്യാപനങ്ങളായി സംരക്ഷിക്കപ്പെടും. നിങ്ങൾ എവിടെയായിരുന്നു എന്ന് തെളിയിക്കാൻ ഈ സൈറ്റിനായി ഫോൺ ലൊക്കേഷൻ ഓൺ ചെയ്യുക."
+  },
+  "offlineTitle": {
+    "en": "No network",
+    "ml": "നെറ്റ്‌വർക്കില്ല."
+  },
+  "offlineBody": {
+    "en": "Nothing was sent. Check your mobile data and try again.",
+    "ml": "ഒന്നും അയച്ചില്ല. നിങ്ങളുടെ മൊബൈൽ ഡാറ്റ പരിശോധിച്ച ശേഷം വീണ്ടും ശ്രമിക്കുക."
+  },
+  "notUnderstoodTitle": {
+    "en": "Not saved",
+    "ml": "സേവ് ചെയ്തിട്ടില്ല."
+  },
+  "notUnderstoodBody": {
+    "en": "Say what you emptied, how much, and where.",
+    "ml": "നിങ്ങൾ ഒഴിഞ്ഞ മാലിന്യത്തിന്റെ തരവും അളവും, അത് ഒഴിഞ്ഞ സ്ഥലവും പറയുക."
+  },
+  "unusableTitle": {
+    "en": "That recording could not be used",
+    "ml": "ആ റെക്കോർഡിംഗ് ഉപയോഗിക്കാൻ കഴിഞ്ഞില്ല."
+  },
+  "serviceTitle": {
+    "en": "The language service did not answer",
+    "ml": "ഭാഷാ സേവനം പ്രതികരിച്ചില്ല."
+  },
+  "serviceBody": {
+    "en": "Nothing was saved. Try again in a moment.",
+    "ml": "ഒന്നും സേവ് ചെയ്തിട്ടില്ല. ഒരല്പം കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "serverTitle": {
+    "en": "Could not save",
+    "ml": "സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+  },
+  "fixFailed": {
+    "en": "Could not change the quantity",
+    "ml": "അളവ് മാറ്റാൻ കഴിഞ്ഞില്ല"
+  },
+  "tryAgain": {
+    "en": "Try again",
+    "ml": "വീണ്ടും ശ്രമിക്കുക."
+  },
+  "typeInstead": {
+    "en": "Type instead",
+    "ml": "പകരം ടൈപ്പ് ചെയ്യുക."
+  },
+  "dismiss": {
+    "en": "Dismiss",
+    "ml": "ഈ അറിയിപ്പ് അടയ്ക്കുക"
+  },
+  "boatMissingTitle": {
+    "en": "This boat is not registered",
+    "ml": "ഈ ബോട്ട് രജിസ്റ്റർ ചെയ്തിട്ടില്ല."
+  },
+  "boatMissingBody": {
+    "en": "Go back and pick your boat from the list.",
+    "ml": "തിരികെ പോയി ലിസ്റ്റിൽ നിന്ന് നിങ്ങളുടെ ബോട്ട് തിരഞ്ഞെടുക്കുക."
+  },
+  "loadFailTitle": {
+    "en": "Could not load your boat",
+    "ml": "നിങ്ങളുടെ ബോട്ട് ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല."
+  },
+  "pickBoat": {
+    "en": "Pick your boat",
+    "ml": "നിങ്ങളുടെ ബോട്ട് തിരഞ്ഞെടുക്കുക"
+  }
+}
