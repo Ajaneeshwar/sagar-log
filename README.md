@@ -120,7 +120,7 @@ One voice entry, from the microphone to a confirmed record:
 
 1. The crew member speaks into the phone. The browser records the audio.
 2. Sarvam `saaras:v4` turns the speech into text in the language spoken, and into English. Typed text in another language goes through `sarvam-translate:v1`.
-3. `gemma4` (an open-weight model served by Sarvam) reads the English sentence and returns the kind of waste, the handover method, the quantity, the vehicle number, the receiver and the place.
+3. `sarvam-105b-conversations` (Sarvam's real-time dialogue model, reasoning off, on `POST /v2/chat/completions`) reads the English sentence and returns the kind of waste, the handover method, the quantity, the vehicle number, the receiver and the place.
 4. For a collection point, the server compares the phone's position with the known collection points, taking open or closed status into account.
 5. If the crew adds a receipt or slip photo, `gemma4` (vision model served by Sarvam) reads it.
 6. The server sets the proof level: Declared, Location or Receipt.
@@ -134,7 +134,7 @@ The **Call owner** reminder runs separately. The server writes the reminder from
 ```mermaid
 flowchart LR
     A[Crew voice in browser] --> B[saaras:v4<br/>speech to text]
-    B --> C[gemma4 served by Sarvam<br/>kind, method, vehicle, receiver]
+    B --> C[sarvam-105b-conversations<br/>kind, method, vehicle, receiver]
     P[Phone location] --> D[Proof level]
     R[Receipt or slip photo] --> E[gemma4 vision served by Sarvam<br/>reads photo]
     C --> D
@@ -155,6 +155,21 @@ flowchart LR
 - **Voice & Indian languages**: crews speak Malayalam, Tamil, Hindi or another Indian language and hear the reply back via Sarvam (`saaras:v4`, `sarvam-translate:v1`, `bulbul:v4-flash`). Screens offer English, Malayalam, Tamil, Hindi, or English with Malayalam side by side.
 - **Physical-world verification**: phone location, receipt/slip photos, number-plate checks, handover QR codes, boat stickers and truck pickup-vs-unload reconciliation tie digital records to physical handovers.
 
+## Sarvam integration (Checkpoint 2 summary)
+
+**Problem:** Fishing-boat crews returning to Indian harbours have no simple, multilingual way to prove where sewage, used oil, plastic, and nets were handed over, leaving receivers and inspectors without a shared pickup-to-unload record.
+
+| Sarvam product / model | What it does in Sagar Log |
+| --- | --- |
+| `saaras:v4` (Speech to Text) | Transcribes crew voice recordings in the spoken Indian language and translates them to English. |
+| `sarvam-translate:v1` (Translation) | Translates typed messages and replies across 22 Indian languages while keeping place names intact (with `/text-lid` for language detection). |
+| `sarvam-105b-conversations` (Chat Completions) | Runs text-only structured extraction on `POST /v2/chat/completions` (reasoning off) to parse waste kind, method, quantity, vehicle number, receiver, and place. |
+| `gemma4` (open-weight vision model served by Sarvam) | Reads receipt/slip photos and visitor dumping-report photos on `POST /v2/chat/completions` using base64 image inputs. |
+| Bulbul v4 Flash (`bulbul:v4-flash`, Text to Speech) | Speaks confirmation and guidance replies back to the crew in their language. |
+| Sarvam Voice Agents (optional) | Places outbound pump-out reminder calls in Malayalam or English when configured. |
+
+**How they are connected:** Crew audio goes to `saaras:v4` (or typed text to `/text-lid` + `sarvam-translate:v1`), and the English sentence is parsed into a structured handover by `sarvam-105b-conversations`. Any receipt or visitor-report photo is read by `gemma4`, and the server checks phone location, writes a hash-chained record with a QR handover code, and speaks the reply back via `sarvam-translate:v1` and Bulbul v4 Flash. When configured, Sarvam Voice Agents triggers outbound owner reminders from the same boat-status records.
+
 ## Tech stack
 
 | Part | Choice |
@@ -162,7 +177,7 @@ flowchart LR
 | Frontend | Vite, React, TypeScript, Tailwind CSS v4, Motion, React Router. In `web/`. |
 | Backend | Node.js 22 or later. One small server, `server.mjs`, with no dependencies. |
 | Data | One JSON file plus photo files. Each record is chained to the previous one by a hash. |
-| Voice and AI | Powered by Sarvam: `saaras:v4` (speech to text), `sarvam-translate:v1` (translation), `bulbul:v4-flash` / Bulbul v4 Flash (text to speech), `gemma4` (open-weight vision model served by Sarvam for structured extraction, receipt photos and visitor report photos), and Sarvam Voice Agents (owner reminder call). |
+| Voice and AI | Powered by Sarvam: `saaras:v4` (speech to text), `sarvam-translate:v1` (translation across 22 Indian languages), `sarvam-105b-conversations` (text-only structured extraction, reasoning off), `bulbul:v4-flash` / Bulbul v4 Flash (text to speech), `gemma4` (open-weight vision model served by Sarvam for receipt photos and visitor report photos), and Sarvam Voice Agents (owner reminder call). |
 | Map | Leaflet with OpenStreetMap. |
 | Fonts | Fraunces, Inter and the Anek family for Malayalam, Tamil, Devanagari, Bangla and Odia, bundled from npm. |
 
@@ -237,7 +252,7 @@ Every route is described in [docs/API.md](docs/API.md).
 - An offline queue, so the crew can log offshore without signal and sync when back at harbour.
 - Plant-side intake records, so each plant keeps its own log of what it received.
 - A native Malayalam speaker to check every updated line.
-- Live verification of `sarvam-105b` (with reasoning disabled) for text-only extraction, keeping `gemma4` only for image inputs.
+- Live verification of `sarvam-105b-conversations` (text extraction), `saaras:v4`, `sarvam-translate:v1`, Bulbul v4 Flash, and `gemma4` (photos) with a live `SARVAM_API_KEY`.
 
 ## Historical references
 
