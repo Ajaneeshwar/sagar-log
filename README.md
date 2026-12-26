@@ -2,9 +2,7 @@
 
 A multilingual voice logbook for waste handovers from Indian boats, covering fishing harbours and the coast across India.
 
-Adapted for the **Sarvam Year-End Hackathon**. The project originally began as Kayal Log for the Alappuzha backwaters (HackaThoni, November 2026), and is now Sagar Log for coastal boats and fishing harbours across India.
-
-Historical v1 deck (earlier HackaThoni edition, kept for archive): [docs/deck/kayal-log.pptx](docs/deck/kayal-log.pptx), with slide images in [docs/deck/slides](docs/deck/slides).
+Built for the **Sarvam Year-End Hackathon**.
 
 ## Try it
 
@@ -35,9 +33,9 @@ The screens open in English. Every page has a language switch for English, Malay
 | Boat record | `/boat/<id>` | Guests & visitors, on a phone | A certificate with a green, amber or red seal, the boat's log, and a form to report dumping with a photo. Reached by QR code. |
 | Dashboard | `/dashboard` | Inspectors, on a laptop | Map, boats by urgency, live log, truck custody, visitor reports, QR stickers, CSV export and Call owner. |
 
-<img src="docs/screens/landing-desktop.png" alt="Historical v1 landing screenshot showing the original layout" width="100%">
+<img src="docs/screens/landing-desktop.png" alt="Sagar Log landing page for Indian coast fishing harbours, with a live boat record" width="100%">
 
-Historical v1 screenshot — showing the original layout and live boat-record flow.
+Landing page, with a live boat record that anyone can open without signing in.
 
 Each entry gets one of four proof levels, from weakest to strongest. The seal is the boat's sewage status, not the proof badge on an individual entry. The seal column below applies to sewage entries within the configured overdue window (`OVERDUE_DAYS`, 90 days by default), excluding withdrawn and disputed entries. Solid-waste entries do not determine the seal.
 
@@ -67,52 +65,52 @@ On the dashboard, an inspector can:
 2. At `/operator`, choose **Coastal Septic Services** and sign in with demo code `2222`. Type the handover code or scan the crew's QR code, check the quantity and choose **Confirm received**. The matching receiver can confirm within 72 hours of the entry.
 3. Open `/boat/sagar-rani` and the inspector dashboard. The entry now has Confirmed proof; the recent handover qualifies for the green Verified seal. Both pages refresh after the confirmation. Sagar Rani may already have a green seal from another sewage entry, so check the entry's proof badge as well.
 
-## Screenshots (historical v1 UI)
+## Screenshots
 
-These screenshots are from the original v1 release and illustrate the workflow; run the app locally to view the Sagar Log coastal fishing-boat UI and sample data.
+Screens from the current Sagar Log app, using the synthetic sample data in `lib/seed.mjs`.
 
 <table>
   <tr>
     <td valign="top" align="center">
-      <img src="docs/screens/crew-phone.png" alt="Historical v1 crew page with voice logging controls" width="260">
+      <img src="docs/screens/crew-phone.png" alt="Sagar Log crew page for Sagar Rani with voice logging controls" width="260">
       <p>Log waste by voice.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/boat-record-phone.png" alt="Historical v1 public boat record with its verified seal" width="260">
+      <img src="docs/screens/boat-record-phone.png" alt="Sagar Log public boat record for Sagar Rani with its verified seal" width="260">
       <p>Public boat record.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/crew-past-entries-phone.png" alt="Historical v1 crew history panel showing past entries" width="260">
+      <img src="docs/screens/crew-past-entries-phone.png" alt="Sagar Log crew history panel showing past entries for Sagar Rani" width="260">
       <p>Crew’s past entries.</p>
     </td>
   </tr>
   <tr>
     <td valign="top" align="center">
-      <img src="docs/screens/crew-proof-photo-phone.png" alt="Historical v1 crew page showing a slip photo raising proof to Receipt" width="260">
+      <img src="docs/screens/crew-proof-photo-phone.png" alt="Sagar Log crew page showing a slip photo raising proof to Receipt" width="260">
       <p>A slip photo raises the proof to Receipt.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/operator-confirm-phone.png" alt="Historical v1 receiver confirmation screen" width="260">
+      <img src="docs/screens/operator-confirm-phone.png" alt="Sagar Log receiver screen where Coastal Septic Services checks a Konkan Pearl handover" width="260">
       <p>The receiver checks the handover.</p>
     </td>
     <td valign="top" align="center">
-      <img src="docs/screens/operator-confirmed-phone.png" alt="Historical v1 confirmed handover screen" width="260">
+      <img src="docs/screens/operator-confirmed-phone.png" alt="Sagar Log confirmed handover screen for Konkan Pearl" width="260">
       <p>Handover confirmed.</p>
     </td>
   </tr>
 </table>
 
-<img src="docs/screens/overdue-record-desktop.png" alt="Historical v1 overdue boat record screenshot" width="100%">
+<img src="docs/screens/overdue-record-desktop.png" alt="Sagar Log overdue boat record for Malabar Wave" width="100%">
 
-Overdue record — the boat’s status, last-entry proof and intact record (v1 screenshot).
+Overdue record: the boat’s status, last-entry proof and intact record.
 
-<img src="docs/screens/dashboard-desktop.png" alt="Historical v1 inspector dashboard screenshot" width="100%">
+<img src="docs/screens/dashboard-desktop.png" alt="Sagar Log inspector dashboard with the harbour map and live log" width="100%">
 
-Inspector dashboard — the live map, weekly activity and recent waste handovers (v1 screenshot).
+Inspector dashboard: the harbour map, summary counts and recent waste handovers.
 
-<img src="docs/screens/qr-sticker-desktop.png" alt="Historical v1 printable boat sticker screenshot" width="100%">
+<img src="docs/screens/qr-sticker-desktop.png" alt="Sagar Log printable QR sticker for Sagar Rani" width="100%">
 
-QR sticker — a printable link to a boat’s public waste record (v1 screenshot).
+QR sticker: a printable link to a boat’s public waste record.
 
 ## How it works
 
@@ -253,7 +251,3 @@ Every route is described in [docs/API.md](docs/API.md).
 - Plant-side intake records, so each plant keeps its own log of what it received.
 - A native Malayalam speaker to check every updated line.
 - Live verification of `sarvam-105b-conversations` (text extraction), `saaras:v4`, `sarvam-translate:v1`, Bulbul v4 Flash, and `gemma4` (photos) with a live `SARVAM_API_KEY`.
-
-## Historical references
-
-The earlier v1 context and press links are archived in [docs/PITCH.md](docs/PITCH.md) and [docs/deck/news/SOURCES.md](docs/deck/news/SOURCES.md). They describe the original HackaThoni edition, not India-wide coastal fishing-boat regulations.
